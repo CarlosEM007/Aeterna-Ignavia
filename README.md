@@ -33,7 +33,7 @@ A esposa do protagonista o convida para caminhar e ele prefere ficar em casa com
 - Diálogos com efeito de digitação
 - Perseguição com checkpoint: se o monstro alcançar o jogador, ele volta ao último ponto salvo
 - Música e efeitos sonoros que mudam a cada cena
-- Textos em português e inglês
+- Textos em português e inglês (Por enquanto só inglês aplicado)
 
 ## Como jogar
 
